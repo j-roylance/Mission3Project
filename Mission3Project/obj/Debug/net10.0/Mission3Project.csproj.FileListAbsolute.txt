@@ -26,3 +26,4 @@
 /Users/jensroylance/Desktop/School Stuff/Winter 2026/IS401 - Hilton/Assignments/Mission3Project/Mission3Project/Mission3Project/obj/Debug/net10.0/Mission3Project.pdb
 /Users/jensroylance/Desktop/School Stuff/Winter 2026/IS401 - Hilton/Assignments/Mission3Project/Mission3Project/Mission3Project/obj/Debug/net10.0/Mission3Project.genruntimeconfig.cache
 /Users/jensroylance/Desktop/School Stuff/Winter 2026/IS401 - Hilton/Assignments/Mission3Project/Mission3Project/Mission3Project/obj/Debug/net10.0/ref/Mission3Project.dll
+/Users/jensroylance/Desktop/School Stuff/Winter 2026/IS401 - Hilton/Assignments/Mission3Project/Mission3Project/Mission3Project/obj/Debug/net10.0/Mission3Project.sourcelink.json
